@@ -1,16 +1,41 @@
-# React + Vite
+# NexDesk AI Electron App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**NexDesk AI** is a desktop application built with **Electron + React**. It acts as an AI-powered RAG (Retrieval-Augmented Generation) companion, helping you search for dashboards, team photos, and car images, while demonstrating smooth typing effects and interactive UI features.  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Electron-based cross-platform desktop application
+- AI-powered mock search engine to retrieve:
+  - **Dashboard screenshots**  
+  - **Team photos**  
+  - **Car images** (e.g., BMW photos)
+- Smooth typing animation in headings
+- Blinking cursor for realistic AI typing effect
+- Gradient text for a modern, interactive look
+- Fully modular React + Electron architecture
+- Local images loaded from **public folder**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Installation
+
+1. **Clone the repository:**
+
+```bash
+[git clone https://github.com/Vishal-V-D/Rag-sih-nexdesk]
+```
+
+##Install dependencies using legacy peer deps:
+```bash
+npm install --legacy-peer-deps
+
+```
+
+##Build Electron (Desktop App)
+```bash
+npm run electron:dev
+```
